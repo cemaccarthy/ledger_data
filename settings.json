@@ -11,12 +11,14 @@
       "cancel": true,
       "reject": true,
       "alert": true,
+      "dividend": true,
       "margin": true,
       "ui": false
     }
   },
   "confirmOrders": true,
   "autoConvert": "auto",
+  "drip": false,
   "defaultQty": {
     "stock": 100,
     "crypto": 0.1,
@@ -66,7 +68,15 @@
     "convertPct": 1.5,
     "marginRate": 9,
     "borrowRate": 0.5,
-    "borrowOverrides": {}
+    "borrowOverrides": {},
+    "whtPct": {
+      "US": 15,
+      "TSX": 0,
+      "LSE": 0,
+      "XETRA": 26.375,
+      "EPA": 25,
+      "AMS": 15
+    }
   },
   "watchlists": [
     {

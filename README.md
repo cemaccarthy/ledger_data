@@ -17,4 +17,6 @@ _None._
 ## Cash
 - CAD: 10,000.00
 
-Files: `account.json` (full account), `settings.json` (preferences, no keys), `fills.csv` (every trade).
+Dividends received (net, CAD): 0.00
+
+Files: `account.json` (full account), `settings.json` (preferences, no keys), `fills.csv` (every trade), `dividends.csv` (every dividend).
