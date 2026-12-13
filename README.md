@@ -1,6 +1,6 @@
 # LedgerTrading account
 
-_Paper trading — not real money. Updated 2026-12-13 08:56:17 UTC._
+_Paper trading — not real money. Updated 2026-12-13 09:03:46 UTC._
 
 | | CAD |
 |---|---:|
