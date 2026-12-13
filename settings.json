@@ -1,0 +1,165 @@
+{
+  "v": 1,
+  "theme": "graphite",
+  "sound": {
+    "enabled": true,
+    "volume": 0.6,
+    "events": {
+      "placed": true,
+      "fill": true,
+      "trigger": true,
+      "cancel": true,
+      "reject": true,
+      "alert": true,
+      "margin": true,
+      "ui": false
+    }
+  },
+  "confirmOrders": true,
+  "autoConvert": "auto",
+  "defaultQty": {
+    "stock": 100,
+    "crypto": 0.1,
+    "fx": 10000
+  },
+  "fees": {
+    "stock": {
+      "US": {
+        "flat": 9.95,
+        "perShare": 0,
+        "min": 0
+      },
+      "TSX": {
+        "flat": 9.95,
+        "perShare": 0,
+        "min": 0
+      },
+      "LSE": {
+        "flat": 9.95,
+        "perShare": 0,
+        "min": 0
+      },
+      "XETRA": {
+        "flat": 9.95,
+        "perShare": 0,
+        "min": 0
+      },
+      "EPA": {
+        "flat": 9.95,
+        "perShare": 0,
+        "min": 0
+      },
+      "AMS": {
+        "flat": 9.95,
+        "perShare": 0,
+        "min": 0
+      }
+    },
+    "ukStampPct": 0.5,
+    "frFttPct": 0.4,
+    "usSecPerMillion": 0,
+    "finraTafPerShare": 0.000166,
+    "finraTafMax": 8.3,
+    "cryptoPct": 0.5,
+    "fxPct": 0.002,
+    "fxMin": 2,
+    "convertPct": 1.5,
+    "marginRate": 9,
+    "borrowRate": 0.5,
+    "borrowOverrides": {}
+  },
+  "watchlists": [
+    {
+      "name": "Core",
+      "syms": [
+        "SPY",
+        "QQQ",
+        "AAPL",
+        "MSFT",
+        "NVDA",
+        "AMZN",
+        "RY.TO",
+        "TD.TO",
+        "SHOP.TO",
+        "XIU.TO",
+        "BTC-USD",
+        "ETH-USD",
+        "USD/CAD",
+        "EUR/USD"
+      ]
+    },
+    {
+      "name": "Canada",
+      "syms": [
+        "RY.TO",
+        "TD.TO",
+        "BNS.TO",
+        "BMO.TO",
+        "CM.TO",
+        "ENB.TO",
+        "CNR.TO",
+        "CP.TO",
+        "SHOP.TO",
+        "SU.TO",
+        "CNQ.TO",
+        "ATD.TO",
+        "CSU.TO",
+        "XIU.TO",
+        "XEQT.TO"
+      ]
+    },
+    {
+      "name": "Europe",
+      "syms": [
+        "SHEL.L",
+        "AZN.L",
+        "HSBA.L",
+        "BP.L",
+        "SAP.DE",
+        "SIE.DE",
+        "ALV.DE",
+        "MC.PA",
+        "TTE.PA",
+        "AIR.PA",
+        "ASML.AS",
+        "INGA.AS"
+      ]
+    },
+    {
+      "name": "FX",
+      "syms": [
+        "USD/CAD",
+        "EUR/CAD",
+        "GBP/CAD",
+        "EUR/USD",
+        "GBP/USD",
+        "USD/JPY",
+        "AUD/USD",
+        "USD/CHF",
+        "EUR/GBP",
+        "CAD/JPY"
+      ]
+    },
+    {
+      "name": "Crypto",
+      "syms": [
+        "BTC-USD",
+        "ETH-USD",
+        "SOL-USD",
+        "XRP-USD",
+        "ADA-USD",
+        "DOGE-USD",
+        "AVAX-USD",
+        "LINK-USD",
+        "LTC-USD",
+        "DOT-USD"
+      ]
+    }
+  ],
+  "activeList": 0,
+  "chart": {
+    "interval": "5m",
+    "type": "candle"
+  },
+  "symbol": "AAPL"
+}

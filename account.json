@@ -1,0 +1,35 @@
+{
+ "v": 1,
+ "id": "acct-lm06y9hzlj",
+ "created": 1797152177457,
+ "updated": 1797152177457,
+ "rev": 1,
+ "base": "CAD",
+ "startCash": 10000,
+ "type": "cash",
+ "cash": {
+  "CAD": 10000
+ },
+ "pos": {},
+ "orders": [],
+ "fills": [],
+ "ledger": [
+  {
+   "id": "llm06y9ohtd",
+   "ts": 1797152177457,
+   "kind": "deposit",
+   "ccy": "CAD",
+   "amount": 10000,
+   "note": "Opening balance"
+  }
+ ],
+ "alerts": [],
+ "seq": 1000,
+ "accruedThrough": "2026-12-13",
+ "dayStart": {
+  "ymd": "2026-12-13",
+  "equity": 10000
+ },
+ "lastSeen": 1797152239702,
+ "marginCall": null
+}
